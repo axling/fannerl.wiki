@@ -1,4 +1,4 @@
 # fannerl wiki!#
 
 ##Tutorials##
-[[Simple example explanation]
+[[Simple example explanation]]
