@@ -1,6 +1,8 @@
 # Robot Example
 This is a translation of the FANN [robot.c](https://github.com/libfann/fann/blob/master/examples/robot.c) example to fannerl. It is not a direct translation as we will use some different constructs in fannerl than in the C example. I will also take the opportunity to explain some basic FANN/fannerl concepts.
 
+You can check the fannerl example [robot.erl here](https://github.com/axling/fannerl/blob/master/examples/robot.erl).
+
 ## Startup
 We use the [robot.train](https://github.com/axling/fannerl/blob/master/datasets/robot.train) and [robot.test](https://github.com/axling/fannerl/blob/master/datasets/robot.test) data found in both FANN and fannerl. We will train our artificial neural network, ANN, on these datasets.
 
