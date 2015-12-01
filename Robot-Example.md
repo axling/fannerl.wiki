@@ -39,7 +39,7 @@ It is quite simple to train your ANN if you have the data prepared.
 ```erlang
 ok = fannerl:train_on_data(Network, Train, 3000, 10, DesiredError),
 ```
-Here we train our ANN on the previously loaded dataset for 3000 epochs. We want reports printed each 10th epoch. The training will stop when the desired error is below 0.001 in this case. This will run for a maximum of 3000 epochs, most likely it will return much earlier as the desired error is low enough. We can follow how the error behaves through the reports.
+Here we train our ANN on the previously loaded dataset for 3000 epochs. We want reports printed each 10th epoch. The training will stop when the desired error is below 0.001 in this case. This will run for a maximum of 3000 epochs, most likely it will return much earlier as the desired error becomes low enough. We can follow how the error behaves through the reports.
 
 ## Testing
 To check if our training has been effective we need to check our ANN towards a set of testing data. The test data should preferably be independent from the training data. If you have a dataset it is always good practice to split this up into two parts, a training set and a test set. The training data set could be a bit larger than the test set, the strategy can vary depending on the problem.
